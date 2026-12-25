@@ -13,4 +13,5 @@
 <br>
 <br>
 <br>
-<h5><a href="https://barryallenslove.straw.page/"> straw <div><a href="https://kvyatcavities.atabook.org/?page=1"> ata </h5>
+
+<p align=center> <a href="https://barryallenslove.straw.page/" target="_blank"> alt-straw   &emsp; <a href="https://kvyatcavities.atabook.org/?page=1" target="_blank"> ata
