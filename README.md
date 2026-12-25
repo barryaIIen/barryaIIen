@@ -2,14 +2,14 @@
 <br>
 <br>
 <br>
-<p align="center"> <img src=https://komarev.com/ghpvc/?username=barryhenryallen&color=e3d473&label=bolts&style=plastic&abbreviated=false"/> </p>
+<p align="center"> <img src=https://komarev.com/ghpvc/?username=barryhenryallen&color=fadf7f&label=bolts&style=plastic&abbreviated=false"/> </p>
 <br>
 <br>
 <br>
 <p align="center"> <img src=https://i.pinimg.com/1200x/80/74/b6/8074b6a9b1b1e0464ae93bd4291a0850.jpg </p>
 <br>
 <br>
-- ♡︎ coldflash 
+<sup>- ♡︎ coldflash </sup>
 <br>
 <br>
 <br>
